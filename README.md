@@ -1,3 +1,5 @@
+https://www.loom.com/share/e23b6b4f59004a74b95403ca67054fa6
+
 # Hosting-Your-First-Static-Website-Through-Azure# 
 Lab 01 – Hosting Your First Static Website in Azure
 
